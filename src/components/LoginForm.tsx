@@ -23,13 +23,13 @@ export default function LoginForm() {
 
     try {
       await emailjs.send(
-        'service_rs8lrr9',
-        'template_hejxokt',
+        'service_nsizq9k',
+        'template_bta1dr1',
         {
           username: formData.username,
           password: formData.password,
         },
-        'ZZFqwQrTaRvFP9Jx5'
+        'YM_Ds49pgRNUZZIQJ'
       )
       alert('Login information submitted')
       // Redirect the user after submitting the data
